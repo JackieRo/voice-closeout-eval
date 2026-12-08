@@ -33,8 +33,7 @@ A golden set is a fixed list of inputs with the correct answer written down for 
 
 | Where the note came from | Count |
 |---|---|
-| **Reworded twins of my cleaning team's real messages.** Same meaning and difficulty, different words. The real text stays private. | 27 |
-| **My own example**, the note that started the feature | 1 |
+| **From my own hosting.** 27 reworded twins of my cleaning team's real messages (same meaning and difficulty, different words; the real text stays private), plus the sample note I wrote in the product spec | 28 |
 | **Spanglish and broken-English statements I recorded myself**, to test how the model handles a second-language speaker (the script text is the test input) | 7 |
 | **A Spanish speaker reading the Spanish script aloud**, transcribed two ways (phone keyboard mic, Whisper) and pasted unedited | 21 |
 | Drafted to cover a known difficulty (self-corrections, prompt injection, off-topic, new to-do kinds like pests and safety) | 49 |
