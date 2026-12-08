@@ -183,7 +183,7 @@ A second suite ([`evals/translate/`](evals/translate/)) tests translating her no
 
 ## What's next
 
-Runs are paused while the close-out screen changes. Then:
+**Status:** `closeout-v5` is the current prompt. The next run comes after the close-out screen changes (an Extra work tap and an ideas box), because they change what the AI has to extract. Lined up for that run:
 
 - **Two open answer-key questions.** First: a dictated self-correction ("siete, no, ocho cargas") gets read as 7 by every model in every run. Should the key accept the model asking how many loads, with v6 told to use the last number she says? Second: a guest's dog gets flagged as breaking house rules, but the note doesn't say whether the booking allowed a dog.
 - LLM-as-judge meaning check for the translate suite, calibrated against a native speaker's reading of 10 to 15 translations
