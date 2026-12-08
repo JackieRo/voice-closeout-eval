@@ -102,7 +102,7 @@ Same 69 notes and prompt as run 3. Via OpenRouter with zero data retention, one 
 
 **What the checks can't see:** a separate Promptfoo test found Haiku turning "siete, no, ocho cargas" (she meant 8) into "seven, not eight": every fact present, meaning flipped. Next: an LLM-as-judge meaning check and a Spanish speaker reading a sample.
 
-## Run 5: 2026-12-08, closeout-v4 (wider to-do rule, ideas, 103 notes incl. 34 reworded twins of real messages)
+## Run 5: 2026-12-08, closeout-v4 (wider to-do rule, ideas, 103 notes incl. 34 new: 26 reworded twins of real messages, 8 drafted to-do kinds)
 
 Haiku and Luna only (the cut list: Opus, Sonnet and Sol no better at 15–40× the cost; both DeepSeeks missed serious items). One call at a time. Estimate $0.15, spent $0.08.
 

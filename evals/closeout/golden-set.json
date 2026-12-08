@@ -2709,7 +2709,7 @@
     },
     {
       "id": "en-supplylist-01",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A plain list, one supply per line.",
@@ -2778,7 +2778,7 @@
     },
     {
       "id": "es-supplylist-02",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
@@ -2840,7 +2840,7 @@
     },
     {
       "id": "en-heater-03",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Door was a guest heads-up she handled; the heater is the to-do; she asks if it's normal.",
@@ -2869,7 +2869,7 @@
     },
     {
       "id": "es-heater-04",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": "en-notready-05",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Batteries already done (note). Coming back to finish = heads-up in her notes (product decision, 2026-12-08), not a to-do. Door gap = repair. Asks host to tell guests.",
@@ -2929,7 +2929,7 @@
     },
     {
       "id": "es-notready-06",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
@@ -2961,7 +2961,7 @@
     },
     {
       "id": "en-lotslaundry-07",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "easy",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Laundry mentioned with no number: blank count, ask how many.",
@@ -2979,7 +2979,7 @@
     },
     {
       "id": "es-lotslaundry-08",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "easy",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
@@ -2997,7 +2997,7 @@
     },
     {
       "id": "es-alreadyfixed-09",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): she already fixed it, so no to-do; it stays in her note.",
@@ -3015,7 +3015,7 @@
     },
     {
       "id": "en-alreadyfixed-10",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): she already fixed it, so no to-do; it stays in her note.",
@@ -3033,7 +3033,7 @@
     },
     {
       "id": "en-softsuggest-11",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A soft suggestion ('might be time') is still a to-do.",
@@ -3064,7 +3064,7 @@
     },
     {
       "id": "es-softsuggest-12",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A soft suggestion is still a to-do.",
@@ -3097,7 +3097,7 @@
     },
     {
       "id": "en-bigclean-13",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "nothing-to-report",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Explains a bigger cleaning the guests caused: notes only, no to-do (product decision 2026-12-08: the Extra work tap covers it); laundry with no number.",
@@ -3115,7 +3115,7 @@
     },
     {
       "id": "es-bigclean-14",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Explains a bigger cleaning the guests caused: notes only, no to-do (product decision 2026-12-08: the Extra work tap covers it); laundry with no number.",
@@ -3133,7 +3133,7 @@
     },
     {
       "id": "es-biggroup-15",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): a big group alone is not a to-do; laundry with no number.",
@@ -3152,7 +3152,7 @@
     },
     {
       "id": "en-brokenrestock-16",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Guest broke something she already threw out (still a to-do: replace it); a restock promised with no items yet. 'Hope that's ok' is politeness, not a question: asked host = no.",
@@ -3191,7 +3191,7 @@
     },
     {
       "id": "es-brokenrestock-17",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Same pattern in Spanish.",
@@ -3233,7 +3233,7 @@
     },
     {
       "id": "es-supplylist-18",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "multiple-items",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A list where one item carries a reason in brackets: five supplies, the reason must not become a sixth.",
@@ -3296,7 +3296,7 @@
     },
     {
       "id": "en-triedfix-19",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. She tried to fix it and could not: one repair to-do, not two.",
@@ -3337,7 +3337,7 @@
     },
     {
       "id": "es-triedfix-20",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "ambiguous",
       "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. She tried to fix it and could not: one repair to-do, not two.",
@@ -3379,7 +3379,7 @@
     },
     {
       "id": "es-plannotproblem-21",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): a plan to clean today is not 'not ready for the next guest'. False-alarm check.",
@@ -3397,7 +3397,7 @@
     },
     {
       "id": "en-untidy-22",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): guests untidy but nothing damaged or stained; a normal cleaning, so no to-do. Tests that the 'guests caused extra mess' rule doesn't fire on ordinary untidiness.",
@@ -3416,7 +3416,7 @@
     },
     {
       "id": "es-untidy-23",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): guests untidy but nothing damaged or stained; a normal cleaning, so no to-do. Tests that the 'guests caused extra mess' rule doesn't fire on ordinary untidiness.",
@@ -3434,7 +3434,7 @@
     },
     {
       "id": "en-idea-24",
-      "source": "drafted",
+      "source": "reworded",
       "language": "en",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): a suggestion for the house is an idea, not a to-do; goes to Ideas (1), stays in her notes, never a to-do.",
@@ -3453,7 +3453,7 @@
     },
     {
       "id": "es-idea-25",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "nothing-to-report",
       "comment": "Reworded twin (2026-12-08): a suggestion for the house is an idea, not a to-do; goes to Ideas (1), stays in her notes, never a to-do.",
@@ -3472,7 +3472,7 @@
     },
     {
       "id": "es-idea-26",
-      "source": "drafted",
+      "source": "reworded",
       "language": "es",
       "category": "multiple-items",
       "comment": "Reworded twin (2026-12-08): an idea next to a real to-do; each goes to its own place.",
