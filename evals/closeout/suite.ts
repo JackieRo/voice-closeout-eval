@@ -194,7 +194,7 @@ export const closeoutSuite: EvalSuite<CloseoutCase, Closeout> = {
   parseSet,
   id: (c) => c.id,
   input: (c) => c.input,
-  tags: (c) => ({ language: c.language, category: c.category, pass: c.answered ? 'second (after her answer)' : 'first', source: c.source === 'drafted' ? 'drafted' : c.source.startsWith('dictated') ? c.source : 'real' }),
+  tags: (c) => ({ language: c.language, category: c.category, pass: c.answered ? 'second (after her answer)' : 'first', source: c.source === 'drafted' || c.source === 'reworded' ? c.source : c.source.startsWith('dictated') ? c.source : 'real' }),
   run: (c, options) => extractCloseout(c.input, { ...options, answered: c.answered }),
   score,
   oracle: (c) => ({
