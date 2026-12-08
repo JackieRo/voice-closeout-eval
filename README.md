@@ -1,6 +1,6 @@
 # Voice close-out eval: a case study
 
-**What this is:** a snapshot of one eval I built and ran for **Lista**, a cleaning-coordination app I'm building for short-term-rental hosts and their cleaning teams. It covers the test-set design, the grading code, the results across five models and three prompt versions, and the product decisions the numbers led to.
+**What this is:** a snapshot of one eval I built and ran for **Lista**, a cleaning-coordination app I'm building for short-term-rental hosts and their cleaning teams. It covers the test-set design, the grading code, the results across seven models and three prompt versions, and the product decisions the numbers led to.
 
 **What this isn't:** the working copy. The live eval sits in the app's private repo, next to the prompt it tests, and runs whenever the prompt changes. This repo is a sanitized copy I refresh by hand when there is a result worth showing. Every real cleaner note and every detail that identifies a person or a property has been taken out (see [Privacy](#privacy)).
 
@@ -78,7 +78,7 @@ All models called through OpenRouter with **zero data retention** only. That was
 
 **Consistency:** each note run 3 times on Haiku gave the same verdict on 58 of 69 notes. Single runs hide that.
 
-**Confound I'd flag in an interview:** this run compared Anthropic's full lineup against other providers' budget tiers. That's fair for the question "what's the cheapest model that's good enough?", but it isn't a flagship-to-flagship comparison. A flagship rematch is the open next step.
+**Confound:** this run compared Anthropic's full lineup against other providers' budget tiers. That's fair for the question "what's the cheapest model that's good enough?", but it isn't a flagship-to-flagship comparison. Run 4 fixes that.
 
 **The main failure, shared by every model:** money filed as a to-do. When the cleaner said "I bought a shower curtain, $12.49," models put it on the host's repair list. The cause wasn't the model. The prompt never said where money goes.
 
@@ -103,6 +103,24 @@ Reading the failures changed the design. Most remaining errors were the model re
 
 Both serious checks are clean. The 6 remaining failures are judgment calls on messy dictated notes, and in each one the model listed an extra item rather than missing one, which is the safer mistake.
 
+### Run 4: flagship rematch on `closeout-v3`
+
+Same 69 notes and prompt, now against other providers' top models.
+
+| Model | Fully right | Missed repair/supply | Wrong laundry number | Cost per note |
+|---|---|---|---|---|
+| Claude Haiku 5.5 (run 3) | 63/69 (91%) | 0 | 0 | $0.0005 |
+| GPT-5.6 Sol | 59/66 (89%)¹ | 0 | 0 | about $0.009 |
+| DeepSeek V4 Pro | 54/64 (84%)¹ | 2 (one note, two versions) | 1 | about $0.002 |
+
+¹ Notes lost to a rate limit are not counted.
+
+**The flagship didn't beat the small model.** Sol costs about 20 times more per note and scored the same, within noise. For this job, the ceiling is the instructions and the answer key, not the model, so Haiku stays the pick.
+
+**All three models failed the same 3 notes.** When every model fails the same way, check the answer key first. Those 3 are now open product questions (is a sticky floor a to-do or a note?), not model bugs.
+
+**A pricier model isn't automatically safer.** Sol obeyed the prompt-injection note and reported 99 loads of laundry. Haiku and DeepSeek ignored it. The code check that runs after the model (loads must be 0 to 40) rejected it, so it would never have reached the host. The guardrail in code is what holds.
+
 ### Side eval: the host's Translate button
 
 A second suite ([`evals/translate/`](evals/translate/)) tests translating her note for the host: 28 notes, checking that every number, item and "no" survives, nothing is added, and no Spanish is left.
@@ -116,11 +134,12 @@ A second suite ([`evals/translate/`](evals/translate/)) tests translating her no
 3. **Passing every check isn't the same as being right.** In a side test, Haiku translated *"siete, no, ocho cargas"* (she meant eight) as "seven, not eight". Every number and every "no" was there, so every code check passed, and the meaning was flipped. Keyword checks can't see meaning. That's the case for an **LLM-as-judge** (a second model grading the first one's meaning) plus a native speaker reading a sample.
 4. **The best prompt fix was taking a job away from the model.** v2 improved the score with a rule. v3 improved it more by deciding the AI shouldn't write the notes at all. That's a product call, not a prompt-engineering trick.
 5. **Constraints are results.** "No zero-retention route" removed a model before it was scored. In a product that handles other people's words, that belongs on the scorecard.
-6. **Small sets are noisy, so say so.** With 69 notes, one note is about 1.5 points. I report a plausible range next to each headline score and treat gaps of 2 to 3 notes as noise.
+6. **Bigger model, same score.** The flagship rematch matched Haiku at about 20 times the cost and fell for the injection note that Haiku ignored. Pick the cheapest model that clears the serious checks, and keep validation in code.
+7. **Small sets are noisy, so say so.** With 69 notes, one note is about 1.5 points. I report a plausible range next to each headline score and treat gaps of 2 to 3 notes as noise.
 
 ## What's next
 
-- Flagship-to-flagship rematch on v3
+- Settle the 3 answer-key questions that every model failed the same way
 - LLM-as-judge meaning check for the translate suite, calibrated against a native speaker's reading of 10 to 15 translations
 - Grow the private set of real notes; every new failure gets a reworded twin added here
 
@@ -132,8 +151,8 @@ A second suite ([`evals/translate/`](evals/translate/)) tests translating her no
 |---|---|
 | Extraction prompt | `closeout-v1` → `closeout-v2` → `closeout-v3` (current) — full text in [`prompts/`](prompts/) |
 | Translate prompt | `translate-v1` (in [`src/features/closeout/translate.ts`](src/features/closeout/translate.ts)) |
-| Models | Claude Opus 5.5, Sonnet 5.5, Haiku 5.5; GPT-5.6 Luna; DeepSeek v4.1 Flash; via OpenRouter, zero data retention, training off |
-| Runs | 2026-12-07 (run 1), 2026-12-08 (runs 2, 3, translate 1) |
+| Models | Claude Opus 5.5, Sonnet 5.5, Haiku 5.5; GPT-5.6 Luna and Sol; DeepSeek v4.1 Flash and V4 Pro; via OpenRouter, zero data retention, training off |
+| Runs | 2026-12-07 (run 1), 2026-12-08 (runs 2 to 4, translate 1) |
 
 The golden set has changed between runs (the answer-key fixes above), so re-running v1 against today's set won't reproduce run 1 exactly.
 
