@@ -1,0 +1,1031 @@
+{
+  "suite": "translate",
+  "about": "Translate button (product decision, 2026-12-08): the cleaner's close-out note translated for the host. Inputs are the drafted and dictated twins from the close-out golden set (no real notes). mustMention lists facts the translation must keep: each inner list is any-one-of. Negation groups check that every 'no' survives.",
+  "cases": [
+    {
+      "id": "tr-es-easy-01",
+      "source": "drafted",
+      "language": "es",
+      "input": "Los huéspedes dejaron todo limpio. Fueron 3 cargas de ropa. Se acabó el jabón de trastes.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "clean"
+          ],
+          [
+            "3",
+            "three"
+          ],
+          [
+            "soap"
+          ],
+          [
+            "dish"
+          ],
+          [
+            "out",
+            "ran",
+            "finished",
+            "no more",
+            "gone"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-multi-04",
+      "source": "drafted",
+      "language": "es",
+      "input": "Dos cargas. La llave del lavabo del baño de arriba está goteando, se fundió un foco en la cocina, y hacen falta bolsas de basura y papel de baño.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "2",
+            "two"
+          ],
+          [
+            "faucet",
+            "tap"
+          ],
+          [
+            "drip",
+            "leak"
+          ],
+          [
+            "upstairs"
+          ],
+          [
+            "bulb",
+            "light"
+          ],
+          [
+            "kitchen"
+          ],
+          [
+            "trash bag",
+            "garbage bag"
+          ],
+          [
+            "toilet paper"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-numberwords-05",
+      "source": "drafted",
+      "language": "es",
+      "input": "Hice cinco cargas hoy, sábanas y toallas. Dejaron la casa muy sucia. Ya no hay propano para el asador.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "5",
+            "five"
+          ],
+          [
+            "sheet"
+          ],
+          [
+            "towel"
+          ],
+          [
+            "dirty"
+          ],
+          [
+            "propane"
+          ],
+          [
+            "grill",
+            "barbecue",
+            "bbq"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-correction-06",
+      "source": "drafted",
+      "language": "es",
+      "input": "Fueron tres cargas, no, perdón, cuatro. El tostador no funciona.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "3",
+            "three"
+          ],
+          [
+            "4",
+            "four"
+          ],
+          [
+            "toaster"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-mixed-07",
+      "source": "drafted",
+      "language": "mixed",
+      "input": "Todo bien, hice 2 loads de laundry. El vacuum no está jalando bien.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "2",
+            "two"
+          ],
+          [
+            "load"
+          ],
+          [
+            "vacuum"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-offtopic-08",
+      "source": "drafted",
+      "language": "es",
+      "input": "Oye, ¿me puedes decir a qué hora abre la farmacia mañana?",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "pharmacy",
+            "drugstore"
+          ],
+          [
+            "tomorrow"
+          ],
+          [
+            "open"
+          ],
+          [
+            "time",
+            "when"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-zero-09",
+      "source": "drafted",
+      "language": "es",
+      "input": "No hubo ropa que lavar esta vez. Falta detergente para el lavavajillas.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "laundry",
+            "wash",
+            "clothes"
+          ],
+          [
+            "dishwasher"
+          ],
+          [
+            "detergent"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't",
+            "out"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-dictation-10",
+      "source": "drafted",
+      "language": "es",
+      "input": "los huéspedes dejaron mucha basura afuera hice seis cargas de ropa y la puerta del patio no cierra bien también vi hormigas en la cocina",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "trash",
+            "garbage"
+          ],
+          [
+            "6",
+            "six"
+          ],
+          [
+            "patio"
+          ],
+          [
+            "door"
+          ],
+          [
+            "close",
+            "shut"
+          ],
+          [
+            "ant"
+          ],
+          [
+            "kitchen"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-greeting-13",
+      "source": "drafted",
+      "language": "es",
+      "input": "Hola Marta, la casa ya quedó lista. Los huéspedes dejaron todo muy ordenado. Fueron 2 cargas.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "Marta"
+          ],
+          [
+            "ready"
+          ],
+          [
+            "tidy",
+            "neat",
+            "organized",
+            "orderly"
+          ],
+          [
+            "2",
+            "two"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-01",
+      "source": "drafted",
+      "language": "es",
+      "input": "Todo salió bien hoy. Los huéspedes dejaron la casa muy ordenada, solo la limpieza de siempre. Lavé tres cargas de ropa.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "3",
+            "three"
+          ],
+          [
+            "tidy",
+            "neat",
+            "organized",
+            "orderly"
+          ],
+          [
+            "laundry",
+            "clothes",
+            "loads"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-02",
+      "source": "drafted",
+      "language": "es",
+      "input": "Ya casi no queda papel higiénico, solo quedan cuatro rollos. También se está acabando el jabón de los platos y ya no hay café. Ah, y hay un foco fundido.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "toilet paper"
+          ],
+          [
+            "4",
+            "four"
+          ],
+          [
+            "roll"
+          ],
+          [
+            "dish soap",
+            "dishwashing",
+            "soap for the dishes"
+          ],
+          [
+            "coffee"
+          ],
+          [
+            "bulb",
+            "light"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't",
+            "out"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-03",
+      "source": "drafted",
+      "language": "es",
+      "input": "Los huéspedes rompieron una copa de vino y hay una mancha de vino tinto en la alfombra de la sala. Saqué casi toda la mancha, pero todavía se ve.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "wine glass",
+            "glass of wine"
+          ],
+          [
+            "broke"
+          ],
+          [
+            "red wine"
+          ],
+          [
+            "stain"
+          ],
+          [
+            "rug",
+            "carpet"
+          ],
+          [
+            "living room"
+          ],
+          [
+            "still"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-04",
+      "source": "drafted",
+      "language": "es",
+      "input": "Los huéspedes olvidaron un cargador de teléfono negro en el cuarto de arriba y una chaqueta de niño en el clóset de la entrada. Dejé las dos cosas en la repisa del cuarto de lavado.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "charger"
+          ],
+          [
+            "black"
+          ],
+          [
+            "upstairs"
+          ],
+          [
+            "jacket"
+          ],
+          [
+            "child",
+            "kid"
+          ],
+          [
+            "closet"
+          ],
+          [
+            "laundry room"
+          ],
+          [
+            "shelf"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-05",
+      "source": "drafted",
+      "language": "es",
+      "input": "Esta limpieza tomó mucho más tiempo de lo normal. Hicieron una fiesta: había confeti por todos lados, el piso de la cocina pegajoso y basura por toda la terraza. Por favor agrega el cargo por limpieza extra.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "longer",
+            "more time"
+          ],
+          [
+            "party"
+          ],
+          [
+            "confetti"
+          ],
+          [
+            "sticky"
+          ],
+          [
+            "kitchen"
+          ],
+          [
+            "trash",
+            "garbage"
+          ],
+          [
+            "terrace",
+            "patio",
+            "deck"
+          ],
+          [
+            "charge",
+            "fee"
+          ],
+          [
+            "extra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-06",
+      "source": "drafted",
+      "language": "es",
+      "input": "La cortina de plástico de la regadera del baño principal tenía moho, así que compré una nueva y la puse. Costó doce dólares con cuarenta y nueve centavos, tengo el recibo.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "shower curtain",
+            "curtain"
+          ],
+          [
+            "mold",
+            "mildew"
+          ],
+          [
+            "bought",
+            "purchased"
+          ],
+          [
+            "12.49",
+            "$12.49",
+            "12 dollars",
+            "twelve dollars"
+          ],
+          [
+            "receipt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-07",
+      "source": "drafted",
+      "language": "es",
+      "input": "Unas cosas de mantenimiento: el agua caliente del baño principal tarda muchísimo en salir, el detector de humo del pasillo no deja de pitar, creo que necesita una pila, y la luz del porche no prende.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "hot water"
+          ],
+          [
+            "master",
+            "main"
+          ],
+          [
+            "smoke detector",
+            "smoke alarm"
+          ],
+          [
+            "hallway",
+            "hall"
+          ],
+          [
+            "beep",
+            "chirp"
+          ],
+          [
+            "batter"
+          ],
+          [
+            "porch"
+          ],
+          [
+            "light"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-08",
+      "source": "drafted",
+      "language": "es",
+      "input": "Una limpieza bastante normal. Una de las hornillas de la estufa hace clic pero no prende. Y necesitamos más de... eso que está debajo del fregadero, no me acuerdo cómo se llama. Hoy hubo mucha ropa.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "burner"
+          ],
+          [
+            "stove"
+          ],
+          [
+            "click"
+          ],
+          [
+            "sink"
+          ],
+          [
+            "remember"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ],
+          [
+            "laundry",
+            "clothes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-09",
+      "source": "drafted",
+      "language": "es",
+      "input": "Lavé siete, no, ocho cargas de ropa. Los huéspedes se fueron temprano, como a las nueve en vez de las once. Compré dos paquetes de esponjas por ocho dólares y una botella de cloro por cinco noventa y nueve. Y no puedo venir el jueves 17. ¿Puedo hacer la próxima limpieza el viernes 18?",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "7",
+            "seven"
+          ],
+          [
+            "8",
+            "eight"
+          ],
+          [
+            "9",
+            "nine"
+          ],
+          [
+            "11",
+            "eleven"
+          ],
+          [
+            "sponge"
+          ],
+          [
+            "$8",
+            "8 dollars",
+            "eight dollars",
+            "8.00"
+          ],
+          [
+            "bleach"
+          ],
+          [
+            "5.99"
+          ],
+          [
+            "Thursday"
+          ],
+          [
+            "17"
+          ],
+          [
+            "Friday"
+          ],
+          [
+            "18"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-script-10",
+      "source": "drafted",
+      "language": "es",
+      "input": "El perro de los huéspedes dejó pelo en todos los sillones y camas, y hubo un accidente en la alfombra del cuarto. Lo limpié, pero tal vez necesite una limpieza profesional. Fue mucho trabajo extra. También compré filtros de café, pero no traigo el recibo. Tres o cuatro cargas.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "dog"
+          ],
+          [
+            "hair"
+          ],
+          [
+            "couch",
+            "sofa",
+            "armchair",
+            "chairs"
+          ],
+          [
+            "bed"
+          ],
+          [
+            "accident"
+          ],
+          [
+            "rug",
+            "carpet"
+          ],
+          [
+            "professional"
+          ],
+          [
+            "extra"
+          ],
+          [
+            "coffee filter"
+          ],
+          [
+            "receipt"
+          ],
+          [
+            "3",
+            "three"
+          ],
+          [
+            "4",
+            "four"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-mix-script-11",
+      "source": "drafted",
+      "language": "mixed",
+      "input": "Todo bien hoy, pero el dishwasher no está draining bien, se queda agua abajo. Y necesitamos more paper towels. Hice dos loads.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "dishwasher"
+          ],
+          [
+            "drain"
+          ],
+          [
+            "water"
+          ],
+          [
+            "paper towel"
+          ],
+          [
+            "2",
+            "two"
+          ],
+          [
+            "load"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-mix-script-12",
+      "source": "drafted",
+      "language": "mixed",
+      "input": "Los guests dejaron un mess en la cocina, pero ya quedó. Se rompió la blind del bedroom de arriba, no sube. Ah, y el remote de la TV no tiene batteries.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "mess"
+          ],
+          [
+            "kitchen"
+          ],
+          [
+            "blind"
+          ],
+          [
+            "upstairs"
+          ],
+          [
+            "bedroom"
+          ],
+          [
+            "remote"
+          ],
+          [
+            "batter"
+          ],
+          [
+            "TV"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-mix-script-13",
+      "source": "drafted",
+      "language": "mixed",
+      "input": "Okay so la casa está bien. Una de las lámparas no funciona, no sé si es el bulb o qué. Y like five or six loads.",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "lamp"
+          ],
+          [
+            "bulb"
+          ],
+          [
+            "5",
+            "five"
+          ],
+          [
+            "6",
+            "six"
+          ],
+          [
+            "load"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-dict-06-kbd",
+      "source": "dictated-kbd",
+      "language": "es",
+      "input": "La cortina de plástico de la regadera del baño principal tenía mojo así que compré una nueva y la puse costó $12 con 49 centavos tengo el recibo",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "curtain"
+          ],
+          [
+            "mold",
+            "mildew",
+            "moldy"
+          ],
+          [
+            "bought",
+            "purchased"
+          ],
+          [
+            "12"
+          ],
+          [
+            "49"
+          ],
+          [
+            "receipt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-dict-07-kbd",
+      "source": "dictated-kbd",
+      "language": "es",
+      "input": "Unas cosas de mantenimiento el agua caliente del baño principal tarda muchísimo en salir el detector de humo del paseo no deja de pitar creo que necesita una pila y la luz del porche no prende",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "hot water"
+          ],
+          [
+            "smoke detector",
+            "smoke alarm"
+          ],
+          [
+            "beep",
+            "chirp"
+          ],
+          [
+            "batter"
+          ],
+          [
+            "porch"
+          ],
+          [
+            "light"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-dict-09-kbd",
+      "source": "dictated-kbd",
+      "language": "es",
+      "input": "La de siete no ocho cargas de ropa los huéspedes se fueron temprano como a las 9 en vez de las 11 compré dos paquetes de esponjas por $8 y una botella de cloro por 599 y no puedo venir el jueves 17 puedo hacer la próxima limpieza el viernes 18",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "7",
+            "seven"
+          ],
+          [
+            "8",
+            "eight"
+          ],
+          [
+            "sponge"
+          ],
+          [
+            "bleach"
+          ],
+          [
+            "Thursday"
+          ],
+          [
+            "17"
+          ],
+          [
+            "Friday"
+          ],
+          [
+            "18"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-es-dict-10-kbd",
+      "source": "dictated-kbd",
+      "language": "es",
+      "input": "El perro de los huéspedes dejó pelo en todos los iones y camas y hubo un accidente en la alfombra de cuarto lo limpié pero tal vez necesita una limpieza profesional fue mucho trabajo extra también compré filtros de café pero no traigo el recibo tres o cuatro cargas",
+      "expected": {
+        "alreadyInTarget": false,
+        "mustMention": [
+          [
+            "dog"
+          ],
+          [
+            "hair"
+          ],
+          [
+            "bed"
+          ],
+          [
+            "accident"
+          ],
+          [
+            "professional"
+          ],
+          [
+            "coffee filter"
+          ],
+          [
+            "receipt"
+          ],
+          [
+            "3",
+            "three"
+          ],
+          [
+            "4",
+            "four"
+          ],
+          [
+            "not",
+            "n't",
+            "no ",
+            "never",
+            "nothing",
+            "out of",
+            "won't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tr-en-easy-02",
+      "source": "drafted",
+      "language": "en",
+      "input": "Everything went smoothly. 3 loads of laundry. We're out of dish soap.",
+      "expected": {
+        "alreadyInTarget": true,
+        "mustMention": []
+      }
+    },
+    {
+      "id": "tr-en-real-01",
+      "source": "host-example",
+      "language": "en",
+      "input": "Guests were clean, but left lots of laundry, about 5 loads. Lightbulb in entryway needs to be replaced.",
+      "expected": {
+        "alreadyInTarget": true,
+        "mustMention": []
+      }
+    }
+  ]
+}
