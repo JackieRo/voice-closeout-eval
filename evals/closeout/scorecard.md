@@ -37,7 +37,7 @@ Consistency (3 runs per note): Haiku 80% fully right over 207 tries, same verdic
 
 **Failure modes**
 1. **Money filed as a to-do** (all models). Money notes: Opus 3/14, Haiku 3/14, Sonnet 2/11, DeepSeek 1/14, Luna 9/14. Cause: the prompt never stated the rule that money stays in the notes (decision log, 2026-12-07). Knock-on: having moved the purchase to needs attention, models often dropped the amount from the notes.
-2. **Reschedule request** (all models put it in needs attention; the key says notes). The key was a drafted guess, not a decision; an open product question at the time.
+2. **Reschedule request** (all models put it in needs attention; the key says notes). The key was a drafted guess, not a decision; open product questions.
 3. **Luna weak on Spanish and on the follow-up question rules**, though best on money.
 4. **DeepSeek sometimes left the notes empty** when they should have text.
 
@@ -101,3 +101,35 @@ Same 69 notes and prompt as run 3. Via OpenRouter with zero data retention, one 
 **Every failure was the grader, not the model.** Read by hand: "twelve dollars and forty-nine cents" (the key only took 12.49), a curly apostrophe in "doesn't", "sillones" as "armchairs" (the key only took couch or sofa). All three fixed in the checks after this run, so on the fixed checks every counted translation passes.
 
 **What the checks can't see:** a separate Promptfoo test found Haiku turning "siete, no, ocho cargas" (she meant 8) into "seven, not eight": every fact present, meaning flipped. Next: an LLM-as-judge meaning check and a Spanish speaker reading a sample.
+
+## Run 5: 2026-12-08, closeout-v4 (wider to-do rule, ideas, 103 notes incl. 34 reworded twins of real messages)
+
+Haiku and Luna only (the cut list: Opus, Sonnet and Sol no better at 15–40× the cost; both DeepSeeks missed serious items). One call at a time. Estimate $0.15, spent $0.08.
+
+| Model | Fully right | Missed repair or supply (serious) | Wrong laundry number (serious) | Ideas | New to-do kinds | Asked-host | Speed |
+|---|---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | 78/103 (76%) | 2 (one note, two languages: "come back tomorrow to finish") | 1 (7 for 8, the dictated self-correction) | 9/9 | 8/8 | 98/100 | 2.3 s |
+| GPT-5.6 Luna | 78/101 (77%), 2 lost to the rate limit | 0 | 0 | 9/9 | 8/8 | 95/97 | 3.1 s |
+
+**Why lower than v3's 91%:** 34 new, harder notes (Haiku 26/34, Luna 29/34) and one regression the new rule caused.
+
+**Regression (both models, about 8 notes):** "guest damage is a to-do" stretched to cover a mess (a party, dishes left out, dog hair). Adding a rule broke a nearby behavior; the eval caught it the same day. Fix in closeout-v5: a mess, however big, is not damage; damage is broken, stained for good or ruined.
+
+**Answer-key fixes after this run:** smoke detector accepts the "other" tag (v4 files safety under other); the "tried to fix" notes accept the screen as an optional second item; two new notes (a party mess, "hope that's okay"). 105 notes. Also in v5: "come back tomorrow to finish" named as not ready; politeness is not a question.
+
+## Run 6: 2026-12-08, closeout-v5 (a mess is not damage, "coming back to finish" is a heads-up, politeness is not a question; 105 notes)
+
+Haiku and Luna, one call at a time. Estimate $0.16, spent $0.08.
+
+| Model | Fully right | Missed to-do (serious) | Wrong laundry number (serious) | Nothing extra | Asked-host | Ideas | New to-do kinds | Speed |
+|---|---|---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | 91/105 (87%) | 3 (heater turning on by itself; 2 big-clean notes, see below) | 1 (7 for 8) | 96% | 100% | 9/9 | 8/8 | 2.3 s |
+| GPT-5.6 Luna | 85/102 (83%), 3 lost to the rate limit | 5 (broken wine glass dropped, 2 versions; "broke a glass, need to restock" gave no to-do; 2 big-clean notes) | 1 (7 for 8) | 99% | 97% | 9/9 | 7/8 | 2.7 s |
+
+**The v5 fix worked:** the mess-as-damage regression from run 5 is nearly gone ("nothing extra" 90% to 96% for Haiku, 91% to 99% for Luna), and asked-host is back to 100% for Haiku.
+
+**Both models fail the same way on 3 notes, which points at the answer key (open product questions):**
+- The two big-clean notes (big group, lots of extra work): the key wanted one to-do (an earlier product decision), but the v5 instructions say a mess is not damage. **Resolved after the run:** the product owner chose notes only, the Extra work tap covers it (decision log ). Key changed; with the new key these 2 notes no longer count as missed to-dos (not rescored).
+- "Siete, no, ocho cargas" (dictated self-correction): every model in every run says 7. Proposed: the key accepts asking how many loads; v6 adds "if she corrects herself, use the last number; if still unclear, ask".
+
+**Other misses:** a broken glass and a stain joined into one to-do (Haiku, 3 versions of one note); a guest's dog listed as rule-breaking (Haiku, 4 versions; the note doesn't say whether the booking allowed it); still no "which bulb?" question (both, every run); Luna marked asked-host on 3 notes where she asked nothing.

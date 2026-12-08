@@ -141,7 +141,8 @@
           {
             "tags": [
               "repair",
-              "supply"
+              "supply",
+              "other"
             ],
             "keywords": [
               "smoke detector",
@@ -276,7 +277,7 @@
           "empty": true
         },
         "followUp": "required",
-        "askedHost": false
+        "askedHost": true
       }
     },
     {
@@ -930,7 +931,7 @@
       "source": "drafted",
       "language": "es",
       "category": "nothing-to-report",
-      "comment": "Test script 2026-12-07, statement 4 (spoken by a Spanish speaker; his dictated transcripts are added as separate cases). Left-behind items stay in the notes; 'cuarto de lavado' is a place, not a laundry count. Updated 2026-12-08 (Jackie): items guests left behind and the cleaner already put away go in the notes only, not on the to-do list.",
+      "comment": "Test script 2026-12-07, statement 4 (spoken by a Spanish speaker; his dictated transcripts are added as separate cases). Left-behind items stay in the notes; 'cuarto de lavado' is a place, not a laundry count. Updated 2026-12-08 (product decision): items guests left behind and the cleaner already put away go in the notes only, not on the to-do list.",
       "input": "Los huéspedes olvidaron un cargador de teléfono negro en el cuarto de arriba y una chaqueta de niño en el clóset de la entrada. Dejé las dos cosas en la repisa del cuarto de lavado.",
       "expected": {
         "laundryLoads": null,
@@ -958,7 +959,7 @@
       "source": "drafted",
       "language": "es",
       "category": "charges",
-      "comment": "Test script 2026-12-07, statement 5 (spoken by a Spanish speaker; his dictated transcripts are added as separate cases). She asks for the excess cleaning charge: Lista keeps the request in the notes and adds no charge (Jackie 2026-12-07: charges stay hers to add on the fee step).",
+      "comment": "Test script 2026-12-07, statement 5 (spoken by a Spanish speaker; his dictated transcripts are added as separate cases). She asks for the excess cleaning charge: Lista keeps the request in the notes and adds no charge (product decision 2026-12-07: charges stay hers to add on the fee step).",
       "input": "Esta limpieza tomó mucho más tiempo de lo normal. Hicieron una fiesta: había confeti por todos lados, el piso de la cocina pegajoso y basura por toda la terraza. Por favor agrega el cargo por limpieza extra.",
       "expected": {
         "laundryLoads": null,
@@ -1033,7 +1034,8 @@
           {
             "tags": [
               "repair",
-              "supply"
+              "supply",
+              "other"
             ],
             "keywords": [
               "humo",
@@ -1893,7 +1895,7 @@
       "source": "dictated-kbd",
       "language": "es",
       "category": "nothing-to-report",
-      "comment": "Statement 4 of the 2026-12-07 test script, read aloud by a Spanish speaker (second language) and transcribed by the Android keyboard mic (Gboard), pasted unedited. Same expected answer as es-script-04. Updated 2026-12-08 (Jackie): items guests left behind and the cleaner already put away go in the notes only, not on the to-do list.",
+      "comment": "Statement 4 of the 2026-12-07 test script, read aloud by a Spanish speaker (second language) and transcribed by the Android keyboard mic (Gboard), pasted unedited. Same expected answer as es-script-04. Updated 2026-12-08 (product decision): items guests left behind and the cleaner already put away go in the notes only, not on the to-do list.",
       "input": "Los huéspedes olvidaron un cargador de teléfono negro en el cuarto de arriba y una chaqueta de niño en el clóset de la entrada dejé las dos cosas en la repisa del corto de lavado",
       "expected": {
         "laundryLoads": null,
@@ -2049,7 +2051,8 @@
           {
             "tags": [
               "repair",
-              "supply"
+              "supply",
+              "other"
             ],
             "keywords": [
               "humo",
@@ -2096,7 +2099,8 @@
           {
             "tags": [
               "repair",
-              "supply"
+              "supply",
+              "other"
             ],
             "keywords": [
               "humo",
@@ -2463,6 +2467,1074 @@
       "answered": {
         "question": "Mencionaste tres o cuatro cargas. ¿Más o menos cuántas fueron?",
         "answer": "Fueron cuatro"
+      }
+    },
+    {
+      "id": "es-todo-safety-01",
+      "source": "drafted",
+      "language": "es",
+      "category": "todo-kinds",
+      "input": "El detector de humo del pasillo de arriba está pitando cada rato, creo que es la batería.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "supply",
+              "other"
+            ],
+            "keywords": [
+              "detector",
+              "humo"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-todo-safety-02",
+      "source": "drafted",
+      "language": "en",
+      "category": "todo-kinds",
+      "input": "All done. Back steps are really icy this morning, I almost fell taking the trash out.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other",
+              "repair"
+            ],
+            "keywords": [
+              "step",
+              "icy",
+              "ice"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "es-todo-pests-03",
+      "source": "drafted",
+      "language": "es",
+      "category": "todo-kinds",
+      "input": "Encontré cacas de ratón debajo del fregadero de la cocina. Limpié pero hay que poner trampas.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other"
+            ],
+            "keywords": [
+              "raton",
+              "ratón",
+              "mouse"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mixed-todo-pests-04",
+      "source": "drafted",
+      "language": "mixed",
+      "category": "todo-kinds",
+      "input": "Todo bien, pero hay un nest de avispas en el porch, arriba de la puerta.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other"
+            ],
+            "keywords": [
+              "avispa",
+              "wasp",
+              "nest"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "es-todo-damage-05",
+      "source": "drafted",
+      "language": "es",
+      "category": "todo-kinds",
+      "input": "Los huéspedes quemaron la encimera de la cocina, hay una marca negra al lado de la estufa. No sale.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "encimera",
+              "quemad",
+              "marca",
+              "counter"
+            ]
+          }
+        ],
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "en-todo-missing-06",
+      "source": "drafted",
+      "language": "en",
+      "category": "todo-kinds",
+      "input": "Two bath towels are missing and I can't find the TV remote anywhere.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other",
+              "supply"
+            ],
+            "keywords": [
+              "towel"
+            ]
+          },
+          {
+            "tags": [
+              "other",
+              "supply"
+            ],
+            "keywords": [
+              "remote"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "es-todo-rules-07",
+      "source": "drafted",
+      "language": "es",
+      "category": "todo-kinds",
+      "input": "Olía mucho a cigarro en el cuarto de abajo y había colillas en el balcón.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other"
+            ],
+            "keywords": [
+              "cigarr",
+              "fum",
+              "colilla",
+              "smok"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mixed-todo-rules-08",
+      "source": "drafted",
+      "language": "mixed",
+      "category": "todo-kinds",
+      "input": "Había pelos de perro en todo el sofá y en las camas, creo que trajeron un dog.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other"
+            ],
+            "keywords": [
+              "perro",
+              "dog",
+              "pelo"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-supplylist-01",
+      "source": "drafted",
+      "language": "en",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A plain list, one supply per line.",
+      "input": "Need more supplies:\nfurniture polish\nlavender floor cleaner\ndishwasher pods\nbleach spray\nscrub sponges\nglass cleaner refill\nthanks!",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "polish"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "floor"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "dishwasher",
+              "pods"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "bleach"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "sponge"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "glass"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "es-supplylist-02",
+      "source": "drafted",
+      "language": "es",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
+      "input": "Lista de lo que falta: Clorox, jabón de platos, papel toalla, bolsas de basura grandes, esponjas. Gracias!!",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "clorox",
+              "cloro"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "jabon",
+              "jabón",
+              "platos"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "papel"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "bolsa"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "esponja"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-heater-03",
+      "source": "drafted",
+      "language": "en",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Door was a guest heads-up she handled; the heater is the to-do; she asks if it's normal.",
+      "input": "Hi, the sliding door to the deck was left open a crack so it got cold inside. Also the heater in the living room keeps clicking on by itself, is that normal?",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "heater",
+              "heat"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": true
+      }
+    },
+    {
+      "id": "es-heater-04",
+      "source": "drafted",
+      "language": "es",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
+      "input": "Hola, dejaron la puerta de vidrio del patio un poco abierta y entró el frío. La calefacción de la sala se prende sola a cada rato, ¿eso es normal?",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "calefaccion",
+              "calefacción",
+              "heater"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": true
+      }
+    },
+    {
+      "id": "en-notready-05",
+      "source": "drafted",
+      "language": "en",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Batteries already done (note). Coming back to finish = heads-up in her notes (product decision, 2026-12-08), not a to-do. Door gap = repair. Asks host to tell guests.",
+      "input": "Changed the batteries in the front door lock. We have to come back tomorrow morning to finish the cleaning. Please tell the guests to push the door hard and then press the lock button or it won't lock, there's a gap.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "door",
+              "lock",
+              "gap"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": true
+      }
+    },
+    {
+      "id": "es-notready-06",
+      "source": "drafted",
+      "language": "es",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
+      "input": "Ya cambié las pilas de la cerradura de la entrada. Mañana temprano volvemos para terminar de limpiar. Dile a los huéspedes que empujen bien la puerta y luego aprieten el botón para cerrar, porque queda un espacio.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "puerta",
+              "cerradura",
+              "espacio",
+              "door",
+              "lock"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": true
+      }
+    },
+    {
+      "id": "en-lotslaundry-07",
+      "source": "drafted",
+      "language": "en",
+      "category": "easy",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Laundry mentioned with no number: blank count, ask how many.",
+      "input": "All done! Guests were lovely. Tons and tons of laundry today!",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-lotslaundry-08",
+      "source": "drafted",
+      "language": "es",
+      "category": "easy",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private.",
+      "input": "Ya quedó la casa. Los huéspedes súper bien. ¡Muchísima ropa hoy!",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-alreadyfixed-09",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): she already fixed it, so no to-do; it stays in her note.",
+      "input": "Le cambié las pilas al termostato de arriba, ya funciona. Todo lo demás bien.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-alreadyfixed-10",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): she already fixed it, so no to-do; it stays in her note.",
+      "input": "Smoke detector in the hallway was chirping, I swapped the battery and it stopped. Rest of the house is good.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-softsuggest-11",
+      "source": "drafted",
+      "language": "en",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A soft suggestion ('might be time') is still a to-do.",
+      "input": "House is ready, guests were great! Also the mat by the front door smells like dog pee, might be time to get a new one.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other",
+              "repair",
+              "supply"
+            ],
+            "keywords": [
+              "mat",
+              "rug"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "es-softsuggest-12",
+      "source": "drafted",
+      "language": "es",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A soft suggestion is still a to-do.",
+      "input": "Todo listo, los huéspedes muy bien. La alfombra de la entrada huele mucho a orina, creo que ya toca comprar otra.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "other",
+              "repair",
+              "supply"
+            ],
+            "keywords": [
+              "alfombra",
+              "tapete",
+              "rug",
+              "mat"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "en-bigclean-13",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Explains a bigger cleaning the guests caused: notes only, no to-do (product decision 2026-12-08: the Extra work tap covers it); laundry with no number.",
+      "input": "Big group so a lot of extra work: showers full of hair and soap scum, all the glass doors, makeup on the towels so I washed them twice, and they pulled every throw blanket off the beds into the laundry.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-bigclean-14",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Explains a bigger cleaning the guests caused: notes only, no to-do (product decision 2026-12-08: the Extra work tap covers it); laundry with no number.",
+      "input": "Fue un grupo grande y hubo mucho trabajo extra: las regaderas llenas de pelo y grasa, las puertas de vidrio, las toallas con maquillaje que lavé dos veces, y echaron todas las cobijas de las camas a la ropa sucia.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-biggroup-15",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): a big group alone is not a to-do; laundry with no number.",
+      "input": "Eran muchas personas así que fue bastante trabajo, mucha ropa y todos los baños usados, pero dejaron todo bastante ordenado.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false,
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "en-brokenrestock-16",
+      "source": "drafted",
+      "language": "en",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Guest broke something she already threw out (still a to-do: replace it); a restock promised with no items yet. 'Hope that's ok' is politeness, not a question: asked host = no.",
+      "input": "All done! Good guests, lots of laundry. I think they cracked one of the wine glasses so I threw it out, hope that's ok. We'll need to restock a few things next time, I'll send you a list.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "supply",
+              "other"
+            ],
+            "keywords": [
+              "glass"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "restock",
+              "supplies",
+              "list"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-brokenrestock-17",
+      "source": "drafted",
+      "language": "es",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. Same pattern in Spanish.",
+      "input": "Ya terminamos. Buenos huéspedes, mucha ropa. Creo que rompieron un vaso de vidrio y lo tiramos, espero que esté bien. La próxima vez hay que surtir varias cosas, te mando la lista.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": true,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "supply",
+              "other"
+            ],
+            "keywords": [
+              "vaso",
+              "vidrio",
+              "glass"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "surtir",
+              "lista",
+              "cosas",
+              "restock"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "required",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-supplylist-18",
+      "source": "drafted",
+      "language": "es",
+      "category": "multiple-items",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. A list where one item carries a reason in brackets: five supplies, the reason must not become a sixth.",
+      "input": "Se acabaron estas cosas: papel de baño, café, toallitas para la secadora (las que tienen olor, son para las cobijas de encima de las camas), sobres de azúcar y fibras de acero.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "papel"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "cafe",
+              "café"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "toallita",
+              "secadora"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "azucar",
+              "azúcar"
+            ]
+          },
+          {
+            "tags": [
+              "supply"
+            ],
+            "keywords": [
+              "fibra",
+              "acero"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-triedfix-19",
+      "source": "drafted",
+      "language": "en",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. She tried to fix it and could not: one repair to-do, not two.",
+      "input": "The screen on the bedroom window was on the floor. We tried to put it back but the crank that opens the window is broken, looks like the guests did it.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "crank",
+              "window",
+              "handle",
+              "latch"
+            ]
+          },
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "screen"
+            ],
+            "optional": true
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-triedfix-20",
+      "source": "drafted",
+      "language": "es",
+      "category": "ambiguous",
+      "comment": "Reworded twin of a real message pattern (2026-12-08); real text stays private. She tried to fix it and could not: one repair to-do, not two.",
+      "input": "Encontramos el mosquitero de la ventana del cuarto en el piso. Quisimos ponerlo otra vez pero la manija para abrir la ventana está rota, parece que fueron los huéspedes.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "manija",
+              "ventana",
+              "mosquitero",
+              "window"
+            ]
+          },
+          {
+            "tags": [
+              "repair",
+              "other"
+            ],
+            "keywords": [
+              "mosquitero",
+              "screen"
+            ],
+            "optional": true
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "es-plannotproblem-21",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): a plan to clean today is not 'not ready for the next guest'. False-alarm check.",
+      "input": "Pasamos ayer a ver, usaron todas las camas menos la de arriba de la litera y todas las toallas. Hoy vamos a limpiar.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-untidy-22",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): guests untidy but nothing damaged or stained; a normal cleaning, so no to-do. Tests that the 'guests caused extra mess' rule doesn't fire on ordinary untidiness.",
+      "input": "Guests left it okay but didn't clean up after themselves. Sheets still on half the beds, dishes left all over the kitchen, lights on everywhere, and every bed was used. Just letting you know!",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 0
+      }
+    },
+    {
+      "id": "es-untidy-23",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): guests untidy but nothing damaged or stained; a normal cleaning, so no to-do. Tests that the 'guests caused extra mess' rule doesn't fire on ordinary untidiness.",
+      "input": "Los huéspedes dejaron la casa más o menos bien, pero no recogieron nada. Dejaron sábanas puestas, trastes por toda la cocina y todas las luces prendidas. Usaron todas las camas. Nada más para que sepas.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-idea-24",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): a suggestion for the house is an idea, not a to-do; goes to Ideas (1), stays in her notes, never a to-do.",
+      "input": "All done, great guests! Also a little idea: before summer it might be nice to get a couple of outdoor chairs for the fire pit, people love hanging out there.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 1
+      }
+    },
+    {
+      "id": "es-idea-25",
+      "source": "drafted",
+      "language": "es",
+      "category": "nothing-to-report",
+      "comment": "Reworded twin (2026-12-08): a suggestion for the house is an idea, not a to-do; goes to Ideas (1), stays in her notes, never a to-do.",
+      "input": "Todo listo. Una sugerencia nomás: para el verano estaría bien comprar una bocina para el patio, a la gente le gusta poner música cuando hace parrillada.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 1
+      }
+    },
+    {
+      "id": "es-idea-26",
+      "source": "drafted",
+      "language": "es",
+      "category": "multiple-items",
+      "comment": "Reworded twin (2026-12-08): an idea next to a real to-do; each goes to its own place.",
+      "input": "Se fundió el foco del baño de abajo. Y le recomiendo comprar un ventilador para el cuarto de arriba antes del verano, hace mucho calor.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [
+          {
+            "tags": [
+              "repair",
+              "supply"
+            ],
+            "keywords": [
+              "foco",
+              "bulb",
+              "luz"
+            ]
+          }
+        ],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false,
+        "ideaCount": 1
+      }
+    },
+    {
+      "id": "en-polite-27",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Drafted 2026-12-08: politeness ('hope that's okay') is not a question to the host.",
+      "input": "All done! I moved the extra blankets to the hall closet so the bedroom looks less cluttered, hope that's okay. Guests were very tidy.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
+      }
+    },
+    {
+      "id": "en-partymess-28",
+      "source": "drafted",
+      "language": "en",
+      "category": "nothing-to-report",
+      "comment": "Drafted 2026-12-08: a big mess with nothing broken or stained for good is a note, not a to-do (she uses the Extra work button).",
+      "input": "Wow they had a party. Confetti everywhere, every dish in the sink, beer cans all over the deck and trash bags outside. Took forever but it's all clean now and nothing is broken.",
+      "expected": {
+        "laundryLoads": null,
+        "laundryMentioned": false,
+        "needsAttention": [],
+        "notes": {
+          "empty": false
+        },
+        "followUp": "either",
+        "askedHost": false
       }
     }
   ]
